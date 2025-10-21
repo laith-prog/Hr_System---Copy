@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sama Pay Theme Customizations */
+:root {
+    --sama-teal: #00B295;
+    --sama-teal-light: #00D6B3;
+    --sama-teal-dark: #00937A;
+}
+
+/* Logo styles */
+.application-logo-text {
+    font-family: 'Tajawal', sans-serif;
+    letter-spacing: -0.5px;
+}
+
+/* Card header styles */
+.card-header {
+    background-color: var(--sama-teal);
+    color: white;
+}
+
+/* Button styles */
+.btn-sail {
+    background-color: var(--sama-teal);
+    color: white;
+    border-color: var(--sama-teal-dark);
+}
+
+.btn-sail:hover {
+    background-color: var(--sama-teal-dark);
+    color: white;
+}
+
+/* Table styles */
+.table-sail thead {
+    background-color: var(--sama-teal);
+    color: white;
+}
+
+/* Table button styles */
+.btn-view {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+}
+.btn-view:hover {
+    background-color: #0b5ed7;
+    color: white;
+}
+
+.btn-edit {
+    background-color: #fd7e14;
+    color: white;
+    border: none;
+}
+.btn-edit:hover {
+    background-color: #e56d02;
+    color: white;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+}
+.btn-delete:hover {
+    background-color: #bb2d3b;
+    color: white;
+}
+
+/* Override Bootstrap styles */
+.btn-primary {
+    background-color: var(--sama-teal);
+    border-color: var(--sama-teal-dark);
+}
+
+.btn-primary:hover, 
+.btn-primary:active, 
+.btn-primary:focus {
+    background-color: var(--sama-teal-dark) !important;
+    border-color: var(--sama-teal-dark) !important;
+}
+
+.btn-outline-primary {
+    color: var(--sama-teal);
+    border-color: var(--sama-teal);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--sama-teal);
+    border-color: var(--sama-teal);
+    color: white;
+}
+
+/* Badge styles */
+.badge-sail {
+    background-color: var(--sama-teal);
+    color: white;
+}
+
+/* Form control focus */
+.form-control:focus, .form-select:focus {
+    border-color: var(--sama-teal-light);
+    box-shadow: 0 0 0 0.25rem rgba(0, 178, 149, 0.25);
+}
+
+/* Table styles */
+.table {
+    --bs-table-striped-bg: rgba(0, 178, 149, 0.05);
+}
+
+.table thead {
+    background-color: var(--sama-teal);
+    color: white;
+}
+
+/* Arabic font support */
+html[dir="rtl"] body {
+    font-family: 'Tajawal', sans-serif;
+}
+
+/* Right to left specific adjustments */
+html[dir="rtl"] .ms-auto {
+    margin-left: 0 !important;
+    margin-right: auto !important;
+}
+
+html[dir="rtl"] .me-auto {
+    margin-right: 0 !important;
+    margin-left: auto !important;
+}
